@@ -1,0 +1,1 @@
+Bij de ontwerpfase heb ik ontwerpen gemaakt voor mijn taak. Uiteindelijk heb ik alleen de mobile en tablet uitgewerkt, omdat Rosalin de desktop heeft uitgewerkt.
