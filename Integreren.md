@@ -1,0 +1,1 @@
+We hebben de codes samengevoegd. Alleen de codes van Rosalin en mij hebben we niet samengevoegd omdat we allebei andere codes gebruikte voor onze pagina's. Dat is een leer puntje voor de volgende keer dat we daar meer mee overleggen
