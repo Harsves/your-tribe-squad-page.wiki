@@ -1,0 +1,1 @@
+Ik heb het menu met JS gedaan. Toen ik klaar was gaf Krijn aan dat het ook met een detail tag kon, maar ik heb het voor nu even gehouden met JS. Ik heb voor iedere groep en de docenten een aparte pagina gemaakt met hun foto, naam en een knop. Ik heb gewerkt met media query en dat vond ik erg leuk om te doen, omdat het mij verder nooit goed was gelukt. Nu wel :)
