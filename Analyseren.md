@@ -2,8 +2,6 @@ Ik was bij deze fase afwezig. Het team is gegaan voor een krant.
 
 # Team Canvas
 
-***
-
 ## Team 4 eyes:
 
 De Squad page was het tweede project en het eerste samenwerkingsproject. Het team bestond uit 6 leden, Maaike, Marwa, Nazneen, Youssra, Rosalin en ik. 
