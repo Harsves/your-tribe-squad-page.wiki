@@ -40,7 +40,7 @@ Suus
 **Overzicht per squad en menu (desktop):**
 Rosalin
 
-###Regels:
+### Regels:
 
 De volgende regels hebben we samengesteld:
 
@@ -48,7 +48,7 @@ Elke dag beginnen met taakverdeling en bespreking
 Doorgeven als we klaar zijn of als iets veranderd is
 Discord/teams gebruiken
 
-###Verwachtingen:
+### Verwachtingen:
 
 Goed met elkaar omgaan
 Respect
@@ -58,7 +58,7 @@ Op tijd reageren
 Verantwoordelijkheid
 Afspraken nakomen
 
-###Persoonlijke leerdoelen:
+### Persoonlijke leerdoelen:
 Mijn persoonlijke leerdoelen zijn het werken met Media Query, minder uitstellen en meer onder schooltijd werken zodat ik niet in mijn vrije tijd hoef te werken.
 
 ![Team Canvas](https://user-images.githubusercontent.com/112931845/193412598-b9c7ed80-e2b9-4224-a2a9-0132ae422c55.png)
