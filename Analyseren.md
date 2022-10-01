@@ -1,6 +1,6 @@
 Ik was bij deze fase afwezig. Het team is gegaan voor een krant.
 
-**#Team Canvas**
+#Team Canvas
 ***
 
 **##Team 4 eyes:**
